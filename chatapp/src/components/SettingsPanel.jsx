@@ -145,6 +145,7 @@ export default function SettingsPanel({ user, theme, onToggleTheme, accent, onCh
               <p className="text-sm font-medium">About Chat-App</p>
               <p className="mt-1 text-xs">Developer · Anshul Chauhan</p>
               <a href="https://github.com/Anshul-sys32" target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-2 text-sm text-accent-text underline underline-offset-4">GitHub · Anshul-sys32</a>
+              <a href="https://support.anshulchauhan405405.workers.dev/" target="_blank" rel="noopener noreferrer" className="mt-2 flex items-center gap-2 text-sm text-accent-text underline underline-offset-4">☕ Buy me a coffee</a>
             </div>
           </nav>
         ) : (
