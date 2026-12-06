@@ -141,6 +141,11 @@ export default function SettingsPanel({ user, theme, onToggleTheme, accent, onCh
                 </button>
               ))}
             </div>
+            <div className="mt-4 rounded-xl border theme-border p-4">
+              <p className="text-sm font-medium">About Chat-App</p>
+              <p className="mt-1 text-xs">Developer · Anshul Chauhan</p>
+              <a href="https://github.com/Anshul-sys32" target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-2 text-sm text-accent-text underline underline-offset-4">GitHub · Anshul-sys32</a>
+            </div>
           </nav>
         ) : (
           <div key={activeSection} className="settings-section-enter min-h-0 flex-1 overflow-y-auto p-4 sm:p-6">
