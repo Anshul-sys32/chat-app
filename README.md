@@ -121,3 +121,7 @@ notification inbox; unread notifications remain available after reconnecting.
 On startup, the server migrates existing message tables to add `is_deleted` and
 attachment metadata columns, makes usernames unique, converts legacy inactive
 accounts to suspended, and permits OAuth-only accounts without passwords.
+
+## Support the developer
+
+[☕ Buy me a coffee](https://support.anshulchauhan405405.workers.dev/) — optional support for Anshul Chauhan's development work across all projects. The contribution page is currently in test mode; real payments are not yet enabled.
